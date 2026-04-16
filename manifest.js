@@ -238,6 +238,17 @@ export default [
     icon: 'explore',
     items: [
       {
+        name: "Readme",
+        description: "New to Hack Club? Read readme to get a birds-eye view of Hack Club - from internships to fun facts",
+        icon: 'card-text',
+        external: true,
+        url: "https://readme.hackclub.com",
+        forUseBy: "everyone",
+        background: "#ea2944",
+        titleColor: "#ffffff",
+        descriptionColor: "#ffffff",
+      },
+      {
         name: "Github Education",
         description: "Get access to tons of hacker resources and free offers",
         img: "/cards/gh.svg",
